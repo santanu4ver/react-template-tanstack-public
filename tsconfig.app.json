@@ -24,7 +24,12 @@
 
     /* Tanstack router */
     "strict": true,
-    "strictNullChecks": true
+    "strictNullChecks": true,
+	
+	/* shadcn UI */
+    "paths": {
+      "@/*": ["./src/*"]
+    }
   },
   "include": ["src"]
 }
